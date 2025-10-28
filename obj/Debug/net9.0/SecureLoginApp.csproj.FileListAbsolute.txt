@@ -1,0 +1,15 @@
+/Users/srisukarki/SecureLoginApp/obj/Debug/net9.0/SecureLoginApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/srisukarki/SecureLoginApp/obj/Debug/net9.0/SecureLoginApp.AssemblyInfoInputs.cache
+/Users/srisukarki/SecureLoginApp/obj/Debug/net9.0/SecureLoginApp.AssemblyInfo.cs
+/Users/srisukarki/SecureLoginApp/obj/Debug/net9.0/SecureLoginApp.csproj.CoreCompileInputs.cache
+/Users/srisukarki/SecureLoginApp/obj/Debug/net9.0/SecureLoginApp.sourcelink.json
+/Users/srisukarki/SecureLoginApp/bin/Debug/net9.0/SecureLoginApp
+/Users/srisukarki/SecureLoginApp/bin/Debug/net9.0/SecureLoginApp.deps.json
+/Users/srisukarki/SecureLoginApp/bin/Debug/net9.0/SecureLoginApp.runtimeconfig.json
+/Users/srisukarki/SecureLoginApp/bin/Debug/net9.0/SecureLoginApp.dll
+/Users/srisukarki/SecureLoginApp/bin/Debug/net9.0/SecureLoginApp.pdb
+/Users/srisukarki/SecureLoginApp/obj/Debug/net9.0/SecureLoginApp.dll
+/Users/srisukarki/SecureLoginApp/obj/Debug/net9.0/refint/SecureLoginApp.dll
+/Users/srisukarki/SecureLoginApp/obj/Debug/net9.0/SecureLoginApp.pdb
+/Users/srisukarki/SecureLoginApp/obj/Debug/net9.0/SecureLoginApp.genruntimeconfig.cache
+/Users/srisukarki/SecureLoginApp/obj/Debug/net9.0/ref/SecureLoginApp.dll
